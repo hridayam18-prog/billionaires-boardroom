@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "Edit(/sessions/**)",
+      "Bash(python .claude/skills/billionaires-boardroom/scripts/check_quotes.py:*)",
+      "Bash(python3 .claude/skills/billionaires-boardroom/scripts/check_quotes.py:*)"
+    ]
+  }
+}

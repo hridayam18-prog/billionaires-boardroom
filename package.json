@@ -1,0 +1,24 @@
+{
+  "name": "billionaires-boardroom",
+  "version": "1.0.0",
+  "private": true,
+  "description": "The Billionaires Boardroom: seven AI advisors built from the public work of Nandan Nilekani, Kunal Shah, Deepinder Goyal, Shantanu Deshpande, Falguni Nayar, Harsh Mariwala and Nikhil Kamath debate an Indian founder's decision in Claude Code, live around a table. Simulations, not affiliated with the founders.",
+  "type": "module",
+  "scripts": {
+    "start": "node app/server.mjs",
+    "start:claude": "node app/start-claude.mjs",
+    "start:codex": "node app/start-codex.mjs",
+    "test": "vitest run",
+    "lint": "node app/scripts/lint.mjs",
+    "smoke": "node app/scripts/smoke.mjs"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "vitest": "^5.0.5"
+  }
+}

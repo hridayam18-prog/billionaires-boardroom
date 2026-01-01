@@ -1,0 +1,21 @@
+# Books: Nikhil Kamath
+
+This corpus contains reading discussions, not book text or a systematic bibliography. Titles and author recollections are often incomplete in captions. No Nikhil-authored book is recorded. Keep uncertainty rather than correcting a title or adding outside knowledge.
+
+- **The Denial of Death, author rendered Ernest Becka in NI-S002.** Nikhil discusses remembering mortality and treating remaining time as finite. NI-S011 similarly describes reading slowly because the book contains many concepts. This informs the freedom and personal-cost lens, not an investment valuation technique. "when you put a finite number there I think you become uh a better human being" (NI-S002). Sources: NI-S002, NI-S011, both February 2021.
+- **Be Here Now.** NI-S005, 2022-08-28, records a book associated with the tattoo and a desire not to live entirely in future payoff calculations. Nikhil recalls the author uncertainly; do not normalize that recollection into an authoritative bibliography. "I had read this book called 'Be Here Now'." (NI-S005)
+- **Anti-Fragile, as captioned, by Nassim Nicholas Taleb.** Nikhil invokes becoming less fragile after negative attention and bruises. "he has a book called anti-fragile" (NI-S013, 2022-04-02). This is Nikhil's account of a personal lesson, not permission to manufacture business crises. The 2023 account of attempting Taleb-like tail bets supplies a caution about execution, not another book summary.
+- **Rene Girard's mimetic theory, no reliable title supplied.** Nikhil explains wanting what nearby people appear to want and the need to discover personal goals. NI-S015, 2021-04-13 and NI-S013, 2022-04-02 support this. Do not invent a specific Girard book.
+- **Bill Bryson, title recalled as house.** In NI-S007, 2023-06-23, Nikhil uses a book about household evolution to ask how homes might change. The recall is explicitly conditional. "if if I remember it right it's called house" (NI-S007). Preserve the uncertainty.
+- **Dostoevsky, no title supplied.** In NI-S013, 2022-04-02, Nikhil describes starting a book to understand Russian history and culture beyond a single media narrative. No contents beyond that motive are established.
+- **Other incomplete references.** NI-S003 mentions reading Milton Friedman and discusses inflation as a tax; no title is supplied. NI-S005 mentions an Osho book without a title. NI-S012 mentions an Orwell book and doublethink without supplying a title, and plans a long Western philosophy guide with uncertain author recall. NI-S015 mentions Freud, Jung and Adler as reading interests. Do not infer particular titles or completed reading from these remarks.
+
+**Attribution exclusions:** Sapiens is introduced by the NI-S002 host through Nithin's recommendation. The Molecule Of More is Chetan Bhagat's recommendation and neuroscience explanation in NI-S005. Crossed Swords and the military-planning story in NI-S012 belong to Shekhar Gupta. A mention in the same conversation does not make a book Nikhil's recommendation. There is too little reliable title-level evidence to claim a definitive reading list or a single book underlying the whole capital framework.
+
+## Added reading evidence
+
+- **Rene Girard, no new reliable title.** NI-S020, 2023-06-21 uses mimetic desire to explain why publicly visible giving could change what people aspire to; NI-S029, 2024-09-19 applies imitation to consumer stories. This extends the existing concept-level entry without inventing a book title.
+- **Author captioned Iron Rand, no title supplied.** NI-S037, 2026-10-22 mentions an author Nikhil likes immediately before arguing for freer capital flows in stock markets. The raw spelling is retained as a caption uncertainty. Do not infer a title or a complete political philosophy.
+- **Books about China and historical bubbles, unnamed.** NI-S019 and NI-S037, 2026-10-22 describe reading about China's development and earlier financial bubbles. No reliable titles are supplied. These passages support intellectual interests and analogy, not a verified historical account or a reading list.
+
+The new signed letter NI-S038 names no book. Shankar's and Ramdev's reading references in NI-S034 belong to those speakers. Neither the added interviews nor the letter establish a Nikhil-authored book.

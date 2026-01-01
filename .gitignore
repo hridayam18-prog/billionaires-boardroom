@@ -1,0 +1,15 @@
+.env
+.env.*
+!.env.example
+node_modules/
+.DS_Store
+__pycache__/
+.pytest_cache/
+
+# your councils stay on your machine; the examples ship with the repo
+sessions/*
+!sessions/.gitkeep
+!sessions/*example*/
+
+# spend ledger
+data/
